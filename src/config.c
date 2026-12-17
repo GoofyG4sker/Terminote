@@ -2,5 +2,9 @@
 
 int changeFilepath(char *filePath[]){
 
+  FILE *configFile = fopen("config.txt","a");
+
+
+
   return 0;
 }
